@@ -3,6 +3,9 @@ title: "Top"
 ---
 
 ## NEWS
+- **2027/01/13-14** Invited talk at [ALMA workshop 2026
+Heating and Cooling in Cluster Cores](https://sites.google.com/view/almaworkshop2026coolcore)
+- **2026/12/22-23** Poster presentation at [Rironkon symposium 2026](https://sites.google.com/view/rironkon2026/)
 - **2026/11/02-06** Talk at [Simulation GEARS](https://indico.ipmu.jp/event/526/)
 - **2026/09/14-17** Invited talk at [Galaxy-IGM workshop 2026](https://sites.google.com/view/galaxy-igm2026/home)
 - **2026/06/08-12** Visiting Max Planck Institute for Astrophysics
